@@ -12,3 +12,4 @@ WORKDIR /app/backend
 RUN g++ -std=c++17 -I crow/include web_main.cpp person1.cpp person2.cpp -o cyber_server -pthread
 
 CMD ["./cyber_server"]
+EXPOSE 18080
