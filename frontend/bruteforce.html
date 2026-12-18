@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brute Force Demo | CYBER SHIELD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🛡 CYBER SHIELD</div>
+        <nav>
+            <a href="/">Home</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="tagline">PASSWORD SECURITY TOOL</p>
+            <h1>Brute Force <span>Demo</span></h1>
+            <p class="description">
+                Watch how a computer tries different digits
+                to find a one-digit password.
+            </p>
+        </section>
+
+        <section class="features">
+            <div class="feature-card">
+                <h3>Try the Brute Force Demo</h3>
+
+                <p>
+                    Enter one digit between 0 and 9.
+                    The program will show each guessing attempt.
+                </p>
+
+                <input
+                    type="password"
+                    id="brutePassword"
+                    maxlength="1"
+                    inputmode="numeric"
+                    placeholder="Enter one digit (0-9)"
+                >
+
+                <button type="button" id="runBruteForce">
+                    Start Brute Force Demo
+                </button>
+
+                <pre id="bruteResult" aria-live="polite"></pre>
+            </div>
+        </section>
+
+        <section class="about">
+            <a href="/" class="main-button">← Back to Home</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>CYBER SHIELD | Stay Safe. Stay Secure.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

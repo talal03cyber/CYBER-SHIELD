@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cipher Lab | CYBER SHIELD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🛡 CYBER SHIELD</div>
+        <nav>
+            <a href="/">Home</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="tagline">PASSWORD SECURITY TOOL</p>
+            <h1>Cipher <span>Lab</span></h1>
+            <p class="description">
+                Encrypt and decrypt messages using the Caesar Cipher.
+            </p>
+        </section>
+
+        <section class="features">
+            <div class="feature-card">
+                <h3>Caesar Cipher</h3>
+
+                <textarea id="cipherMessage"
+                    placeholder="Enter your message"></textarea>
+
+                <input type="number" id="cipherShift"
+                    min="0" value="3" placeholder="Shift">
+
+                <select id="cipherChoice">
+                    <option value="1">Encryption</option>
+                    <option value="2">Decryption</option>
+                </select>
+
+                <button type="button" id="runCipher">
+                    Run Cipher
+                </button>
+
+                <p id="cipherResult" aria-live="polite"></p>
+            </div>
+        </section>
+
+        <section class="about">
+            <a href="/" class="main-button">← Back to Home</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>CYBER SHIELD | Stay Safe. Stay Secure.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

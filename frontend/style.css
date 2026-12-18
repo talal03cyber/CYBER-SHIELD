@@ -1,0 +1,996 @@
+ 
+/* ==========================================
+   CYBER SHIELD
+   PREMIUM CYBERSECURITY WEBSITE DESIGN
+   Dark Navy + Electric Blue
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050d19;
+    color: #eaf2ff;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    min-height: 100vh;
+}
+
+/* ==========================================
+   NAVIGATION
+========================================== */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: rgba(8, 20, 36, 0.96);
+    border-bottom: 1px solid #183a58;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(15px);
+}
+
+.logo {
+    color: #35c9ff;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    text-shadow: 0 0 15px #19bfff55;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav a {
+    color: #b8cce0;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #35c9ff;
+    text-shadow: 0 0 12px #35c9ff88;
+}
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.hero {
+    min-height: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 85px 20px;
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 45%,
+            #123d60 0%,
+            #0a2037 40%,
+            #050d19 78%
+        );
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    border: 1px solid #35c9ff18;
+    border-radius: 50%;
+    box-shadow:
+        0 0 70px #168bc922,
+        inset 0 0 70px #168bc922;
+    pointer-events: none;
+}
+
+.tagline {
+    color: #35c9ff;
+    letter-spacing: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 22px;
+    position: relative;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 58px);
+    line-height: 1.2;
+    margin-bottom: 22px;
+    letter-spacing: -1px;
+    position: relative;
+}
+
+.hero h1 span {
+    color: #35c9ff;
+    text-shadow: 0 0 25px #35c9ff55;
+}
+
+.description {
+    max-width: 680px;
+    color: #a9bfd5;
+    line-height: 1.9;
+    margin-bottom: 30px;
+    font-size: 16px;
+    position: relative;
+}
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.main-button,
+button {
+    display: inline-block;
+    background: linear-gradient(135deg, #35c9ff, #168bc9);
+    color: #04111e;
+    padding: 14px 28px;
+    border: 1px solid #5bd5ff;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 18px #168bc933;
+}
+
+.main-button:hover,
+button:hover {
+    background: linear-gradient(135deg, #70dcff, #32b8f5);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px #168bc966;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* ==========================================
+   FEATURES SECTION
+========================================== */
+
+.features {
+    padding: 85px 8%;
+    text-align: center;
+}
+
+.features h2,
+.about h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+    color: #edf7ff;
+}
+
+.section-description {
+    color: #91a9c1;
+    margin-bottom: 45px;
+}
+
+/* Homepage grid */
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+/* Feature cards */
+
+.feature-card {
+    background: linear-gradient(
+        145deg,
+        #10263e,
+        #0a182a
+    );
+
+    border: 1px solid #1c405f;
+    padding: 32px 25px;
+    border-radius: 15px;
+    text-align: left;
+    transition: all 0.35s ease;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 25px #00000030;
+}
+
+.feature-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: #35c9ff;
+    transition: 0.35s;
+}
+
+.feature-card:hover::before {
+    width: 100%;
+}
+
+.feature-card:hover {
+    border-color: #35c9ff;
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px #00000066,
+                0 0 18px #168bc922;
+}
+
+.feature-card h3 {
+    color: #35c9ff;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    color: #a9bfd5;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.feature-card span {
+    display: inline-block;
+    color: #35c9ff;
+    font-weight: bold;
+    margin-top: 18px;
+    font-size: 14px;
+}
+
+a.feature-card,
+a.feature-card:visited {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+/* Individual tool panel */
+
+.features > .feature-card {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* ==========================================
+   ALL TOOL INPUT BOXES
+========================================== */
+
+#strengthPassword,
+#scorePassword,
+#passwordLength,
+#crackPassword,
+#cipherShift,
+#cipherChoice,
+#cipherMessage,
+#brutePassword {
+
+    display: block;
+    width: 100%;
+    height: 54px;
+    box-sizing: border-box;
+
+    padding: 14px 17px;
+    margin: 14px 0;
+
+    border: 1px solid #294b69;
+    border-radius: 10px;
+
+    background: #071525;
+    color: #eaf2ff;
+
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+/* Text areas */
+
+#cipherMessage {
+    height: 140px;
+    resize: vertical;
+    line-height: 1.7;
+}
+
+/* Input focus */
+
+#strengthPassword:focus,
+#scorePassword:focus,
+#passwordLength:focus,
+#crackPassword:focus,
+#cipherShift:focus,
+#cipherChoice:focus,
+#cipherMessage:focus,
+#brutePassword:focus {
+
+    border-color: #35c9ff;
+    box-shadow: 0 0 0 3px #35c9ff22,
+                0 0 18px #35c9ff18;
+}
+
+/* Placeholder */
+
+input::placeholder,
+textarea::placeholder {
+    color: #718ba5;
+}
+
+/* Dropdown */
+
+#cipherChoice option {
+    background: #071525;
+    color: white;
+}
+
+/* ==========================================
+   TOOL BUTTONS
+========================================== */
+
+#checkStrength,
+#checkScore,
+#generatePassword,
+#checkCrackTime,
+#runCipher,
+#runBruteForce {
+
+    width: 100%;
+    margin-top: 15px;
+}
+
+/* ==========================================
+   RESULT PANELS
+========================================== */
+
+#strengthResult,
+#scoreResult,
+#generatedPassword,
+#crackTimeResult,
+#cipherResult,
+#bruteResult {
+
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+
+    min-height: 60px;
+    margin-top: 24px;
+    padding: 20px;
+
+    background: linear-gradient(
+        145deg,
+        #0b2035,
+        #071525
+    );
+
+    border: 1px solid #1e496c;
+    border-left: 4px solid #35c9ff;
+    border-radius: 10px;
+
+    color: #d9edff;
+    text-align: left;
+    line-height: 1.9;
+
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+/* Brute Force terminal appearance */
+
+#bruteResult {
+    font-family: Consolas, monospace;
+    font-size: 14px;
+    min-height: 130px;
+    color: #aee8ff;
+}
+
+/* ==========================================
+   ABOUT SECTION
+========================================== */
+
+.about {
+    padding: 75px 15%;
+    text-align: center;
+    background: linear-gradient(
+        145deg,
+        #0b1c2e,
+        #081525
+    );
+    border-top: 1px solid #183a58;
+}
+
+.about h2 {
+    margin-bottom: 20px;
+}
+
+.about p {
+    color: #a9bfd5;
+    line-height: 1.9;
+    margin-bottom: 28px;
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer {
+    padding: 28px;
+    text-align: center;
+    color: #829bb4;
+    background: #050d19;
+    border-top: 1px solid #183a58;
+    font-size: 14px;
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 900px) {
+
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .features {
+        padding: 65px 6%;
+    }
+
+    .about {
+        padding: 55px 8%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+        padding: 20px;
+    }
+
+    nav {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero {
+        min-height: 370px;
+        padding: 65px 18px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .features {
+        padding: 50px 6%;
+    }
+
+    .feature-card {
+        padding: 25px 20px;
+    }
+
+    .about {
+        padding: 45px 6%;
+    }
+
+    .features h2,
+    .about h2 {
+        font-size: 28px;
+    }
+}
+
+/* ==========================================
+   CYBER SHIELD - ANIMATED HOMEPAGE EFFECTS
+========================================== */
+
+/* Moving futuristic background grid */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+
+    background-image:
+        linear-gradient(#168bc910 1px, transparent 1px),
+        linear-gradient(90deg, #168bc910 1px, transparent 1px);
+
+    background-size: 45px 45px;
+
+    animation: gridMovement 20s linear infinite;
+}
+
+/* Keep website content above background */
+body > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* Hero glowing light */
+.hero {
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+
+    width: 280px;
+    height: 280px;
+
+    background: #168bc9;
+    border-radius: 50%;
+
+    filter: blur(110px);
+    opacity: 0.20;
+
+    animation: blueGlow 6s ease-in-out infinite alternate;
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* Animated scanner rings */
+.hero::before {
+    animation: scannerPulse 5s ease-in-out infinite;
+}
+
+/* Feature card glowing animation */
+.feature-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.feature-card::after {
+    content: "";
+    position: absolute;
+
+    top: -100%;
+    left: -100%;
+
+    width: 50%;
+    height: 300%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #35c9ff12,
+        transparent
+    );
+
+    transform: rotate(25deg);
+    transition: 0.7s;
+    pointer-events: none;
+}
+
+.feature-card:hover::after {
+    left: 150%;
+}
+
+/* Homepage animations */
+
+@keyframes gridMovement {
+    from {
+        background-position: 0 0;
+    }
+
+    to {
+        background-position: 45px 45px;
+    }
+}
+
+@keyframes blueGlow {
+    0% {
+        transform: translate(-100px, -30px) scale(0.8);
+        opacity: 0.12;
+    }
+
+    50% {
+        opacity: 0.25;
+    }
+
+    100% {
+        transform: translate(100px, 30px) scale(1.3);
+        opacity: 0.18;
+    }
+}
+
+@keyframes scannerPulse {
+    0%, 100% {
+        transform: scale(0.9);
+        opacity: 0.3;
+    }
+
+    50% {
+        transform: scale(1.15);
+        opacity: 0.8;
+    }
+}
+
+/* Respect reduced-motion settings */
+@media (prefers-reduced-motion: reduce) {
+    body::before,
+    .hero::before,
+    .hero::after {
+        animation: none;
+    }
+}
+/* CYBER SHIELD - ANIMATED HOMEPAGE EFFECTS */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background-image:
+        linear-gradient(#168bc910 1px, transparent 1px),
+        linear-gradient(90deg, #168bc910 1px, transparent 1px);
+    background-size: 45px 45px;
+    animation: gridMovement 20s linear infinite;
+}
+
+body > * {
+    position: relative;
+    z-index: 1;
+}
+
+.hero {
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    background: #168bc9;
+    border-radius: 50%;
+    filter: blur(110px);
+    opacity: .20;
+    animation: blueGlow 6s ease-in-out infinite alternate;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.hero::before {
+    animation: scannerPulse 5s ease-in-out infinite;
+}
+
+.feature-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.feature-card::after {
+    content: "";
+    position: absolute;
+    top: -100%;
+    left: -100%;
+    width: 50%;
+    height: 300%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #35c9ff12,
+        transparent
+    );
+    transform: rotate(25deg);
+    transition: .7s;
+    pointer-events: none;
+}
+
+.feature-card:hover::after {
+    left: 150%;
+}
+
+@keyframes gridMovement {
+    from {
+        background-position: 0 0;
+    }
+    to {
+        background-position: 45px 45px;
+    }
+}
+
+@keyframes blueGlow {
+    0% {
+        transform: translate(-100px, -30px) scale(.8);
+        opacity: .12;
+    }
+    50% {
+        opacity: .25;
+    }
+    100% {
+        transform: translate(100px, 30px) scale(1.3);
+        opacity: .18;
+    }
+}
+
+@keyframes scannerPulse {
+    0%, 100% {
+        transform: scale(.9);
+        opacity: .3;
+    }
+    50% {
+        transform: scale(1.15);
+        opacity: .8;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body::before,
+    .hero::before,
+    .hero::after {
+        animation: none;
+    }
+}
+
+/* ===== PREMIUM CYBER SHIELD DESIGN ===== */
+
+/* Animated shield logo */
+.logo {
+    animation: logoGlow 2.5s ease-in-out infinite alternate;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.08);
+}
+
+@keyframes logoGlow {
+    from {
+        text-shadow: 0 0 5px #35c9ff;
+    }
+    to {
+        text-shadow: 0 0 12px #35c9ff, 0 0 28px #168bc9;
+    }
+}
+
+/* Neon glowing feature cards */
+.feature-card {
+    border: 1px solid #1c405f;
+    transition: transform .4s ease, box-shadow .4s ease,
+                border-color .4s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    border-color: #35c9ff;
+    box-shadow:
+        0 0 10px #35c9ff55,
+        0 0 25px #168bc955,
+        inset 0 0 15px #168bc922;
+}
+
+/* Animated neon border */
+.feature-card::before {
+    height: 2px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #35c9ff,
+        #ffffff,
+        #35c9ff,
+        transparent
+    );
+    box-shadow: 0 0 12px #35c9ff;
+}
+
+/* Glowing buttons */
+button,
+.main-button {
+    position: relative;
+    overflow: hidden;
+    transition: all .3s ease;
+}
+
+button:hover,
+.main-button:hover {
+    box-shadow:
+        0 0 10px #35c9ff88,
+        0 0 25px #168bc988;
+}
+
+/* Light sweep across buttons */
+button::after,
+.main-button::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #ffffff66,
+        transparent
+    );
+    transform: skewX(-25deg);
+    transition: left .6s ease;
+    pointer-events: none;
+}
+
+button:hover::after,
+.main-button:hover::after {
+    left: 150%;
+}
+
+/* Glowing section headings */
+.features h2,
+.about h2 {
+    text-shadow: 0 0 15px #35c9ff33;
+}
+
+/* Smooth input focus effect */
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #35c9ff;
+    box-shadow: 0 0 12px #35c9ff66;
+    outline: none;
+}
+
+/* Respect reduced-motion settings */
+@media (prefers-reduced-motion: reduce) {
+    .logo {
+        animation: none;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* ===== CYBER SHIELD FUTURISTIC EFFECTS ===== */
+
+/* Animated background */
+body {
+    background:
+        radial-gradient(ellipse at 15% 20%, #063d68 0%, transparent 35%),
+        radial-gradient(ellipse at 85% 70%, #092c50 0%, transparent 40%),
+        #030914;
+    background-size: 200% 200%;
+    animation: backgroundMove 12s ease-in-out infinite alternate;
+}
+
+@keyframes backgroundMove {
+    0% { background-position: 0% 0%; }
+    100% { background-position: 100% 100%; }
+}
+
+/* Strong neon card effects */
+.feature-card {
+    background: linear-gradient(145deg, #102b49, #071629);
+    border: 1px solid #168bc9;
+    box-shadow: 0 0 12px #168bc933;
+    transition: all .35s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-12px) scale(1.035);
+    border-color: #35c9ff;
+    box-shadow:
+        0 0 15px #35c9ff,
+        0 0 35px #168bc9aa,
+        0 0 65px #168bc955;
+}
+
+/* Animated glowing card line */
+.feature-card::before {
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #35c9ff,
+        white,
+        #35c9ff,
+        transparent
+    );
+    background-size: 200% 100%;
+    animation: neonLine 3s linear infinite;
+    box-shadow: 0 0 15px #35c9ff;
+}
+
+@keyframes neonLine {
+    from { background-position: 200% 0; }
+    to { background-position: -200% 0; }
+}
+
+/* Large animated hero glow */
+.hero {
+    position: relative;
+    isolation: isolate;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    background: #078de8;
+    filter: blur(130px);
+    opacity: .35;
+    z-index: -1;
+    animation: heroLight 5s ease-in-out infinite alternate;
+}
+
+@keyframes heroLight {
+    from { transform: translateX(-180px) scale(.8); }
+    to { transform: translateX(180px) scale(1.3); }
+}
+
+/* More visible title glow */
+.hero h1 span {
+    color: #35c9ff;
+    text-shadow:
+        0 0 10px #35c9ff,
+        0 0 25px #168bc9,
+        0 0 45px #168bc9;
+}
+
+/* Strong button glow */
+button:hover,
+.main-button:hover {
+    transform: translateY(-5px) scale(1.04);
+    box-shadow:
+        0 0 15px #35c9ff,
+        0 0 35px #168bc9;
+}
+
+/* Animated navigation underline */
+nav a {
+    position: relative;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+    width: 0;
+    height: 2px;
+    background: #35c9ff;
+    box-shadow: 0 0 10px #35c9ff;
+    transition: width .3s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
