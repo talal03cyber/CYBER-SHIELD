@@ -4,6 +4,7 @@
 #include <fstream>
 #include <sstream>
 #include "functions.h"
+#include <cstdlib>
 
 using namespace std;
 
@@ -248,7 +249,9 @@ int main()
     cout << "CYBER SHIELD server is starting..." << endl;
     cout << "Open http://localhost:18080" << endl;
 
-    app.port(18080).multithreaded().run();
+   const char* port = std::getenv("PORT");
+int serverPort = port ? std::stoi(port) : 18080;
 
+app.port(serverPort).multithreaded().run();
     return 0;
 }
